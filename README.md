@@ -105,6 +105,7 @@ In Claude Code, treat `todos` as either Claude's todo mechanism or a plain execu
 | `web-design` | Guides website and web-app UI design, responsive behavior, component reuse, and browser visual review. |
 | `clear-writing` | Keeps docs, plans, final answers, UI copy, and product text readable, concise, personable, and easy to scan. |
 | `game-dev-workflow` | Covers browser-game planning, architecture, assets, UI, and playtesting. |
+| `game-vfx-timing` | Breaks down effect references and turns them into readable, event-aligned real-time VFX with device-tested quality variants. |
 
 ## Account Skills Vs Repo Instructions
 
