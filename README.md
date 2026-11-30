@@ -106,6 +106,7 @@ In Claude Code, treat `todos` as either Claude's todo mechanism or a plain execu
 | `clear-writing` | Keeps docs, plans, final answers, UI copy, and product text readable, concise, personable, and easy to scan. |
 | `game-dev-workflow` | Covers browser-game planning, architecture, assets, UI, and playtesting. |
 | `game-vfx-timing` | Breaks down effect references and turns them into readable, event-aligned real-time VFX with device-tested quality variants. |
+| `game-blender-workflow` | Guides measurable Blender asset briefs, repeatable modeling, and checks in the target engine. |
 
 ## Account Skills Vs Repo Instructions
 
