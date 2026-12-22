@@ -30,6 +30,10 @@ Use this as the entrypoint for browser-game work. Keep gameplay, rendering, UI, 
 - Review game changes through the relevant expert lens before completion: gameplay feel/rules, rendering/camera/framerate, HUD/layout/accessibility, asset preload/format/scale, and save/state correctness.
 - Define "done" for each playable increment: the player can start, understand feedback, recover from failure, and repeat the loop without console errors or layout breakage.
 
+## Public Web Release Gate
+
+Before publishing or updating any public web game, follow `web-game-analytics` and its consent, lifecycle, and receipt verification gates. A visit or loader completion is not an actual player. Document incomplete event coverage rather than declaring analytics done.
+
 ## References
 
 - Browser-game architecture: `references/browser-games.md`
